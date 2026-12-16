@@ -1,0 +1,73 @@
+key|zh-Hans|zh-Hant|en|ja
+menu.language|语言|語言|Language|言語
+menu.name|简体中文|繁體中文|English|日本語
+input.connect|连接 {0}|連接 {0}|Connect {0}|{0} に接続
+input.disconnect|断开输入|中斷連線|Disconnect|接続を解除
+input.pending|授权中|授權中|Waiting…|許可待ち
+input.system|系统输入|系統輸入|Input|入力
+input.label|输  入|輸  入|INPUT|入  力
+input.offline|离线|離線|Offline|未接続
+input.driver|输入组件加载失败|無法載入輸入元件|Audio input failed to load|入力の初期化に失敗しました
+input.absent|未检测到音频输入|找不到音訊輸入|No audio input detected|入力機器が見つかりません
+input.wait|等待麦克风权限…|等待麥克風權限…|Waiting for microphone access…|マイクの使用許可を待っています…
+input.denied|请在系统设置中允许麦克风权限|請在系統設定中允許使用麥克風|Allow microphone access in system settings|システム設定でマイクの使用を許可してください
+input.failed|{0} 连接失败（{1}）|無法連接 {0}（{1}）|Could not connect to {0} ({1})|{0} に接続できません（{1}）
+input.required|请先连接吉他输入|請先連接吉他輸入|Connect your guitar first|ギターを接続してください
+input.lost|输入已断开，请检查设备后重连|輸入已中斷，請檢查裝置後重新連線|Input lost. Check your device and reconnect.|入力が途切れました。機器を確認して再接続してください
+note.target|目  标|目  標|TARGET|目標音
+note.fret|{0} 弦    {1} 品|{0} 弦    {1} 格|String {0}   Fret {1}|{0}弦  {1}フレット
+note.early|早 {0} ms|早 {0} ms|{0} ms early|{0} ms 早い
+note.late|晚 {0} ms|晚 {0} ms|{0} ms late|{0} ms 遅い
+note.higher|再高一点|再高一點|Play higher|もう少し高く
+note.lower|再低一点|再低一點|Play lower|もう少し低く
+play.step|逐音练习|逐音練習|Practice|一音ずつ練習
+play.live|节奏挑战|節奏挑戰|Challenge|リズム挑戦
+play.replay|示范回放|示範回放|Replay|リプレイ
+play.playing|回放中|回放中|Replaying|再生中
+play.restart|重新开始|重新開始|Restart|やり直す
+play.settings|判定设置|判定設定|Timing|判定設定
+play.skip|跳过一音|跳過一音|Skip note|一音スキップ
+play.stop|停止|停止|Stop|停止
+play.back|返回|返回|Back|戻る
+settings.title|判 定 设 置|判 定 設 定|Timing & Input|判定設定
+settings.practice|逐音练习不计时|逐音練習不限時|Practice is untimed|一音ずつ練習では時間制限なし
+settings.timing|实弹偏晚时调高补偿|判定偏晚時調高補償|Increase offset if notes register late|判定が遅れるときは補正値を上げてください
+settings.pitch|允许偏音|音準容差|Pitch tolerance|音程の許容幅
+settings.offset|输入补偿|輸入補償|Input offset|入力補正
+settings.gate|输入门限|輸入閾值|Noise gate|ノイズゲート
+settings.reduced|光效  ·  柔和|光效  ·  柔和|Effects  ·  Soft|演出  ·  控えめ
+settings.normal|光效  ·  标准|光效  ·  標準|Effects  ·  Standard|演出  ·  標準
+settings.done|完成|完成|Done|完了
+result.replay|示范回放  /  示范音轨判定|示範回放  /  分離音軌辨識結果|Replay  /  Demo track results|リプレイ  /  デモ音源の判定結果
+result.step|逐音练习完成|逐音練習完成|Practice complete|練習完了
+result.live|节奏挑战结算|節奏挑戰結果|Challenge results|チャレンジ結果
+result.accuracy|命中率    {0}%|命中率    {0}%|Accuracy    {0}%|ヒット率    {0}%
+lab.title|音效调试|音效調試|Audio lab|サウンド調整
+lab.base|原版|原版|Original|オリジナル
+lab.dynamic|动态|動態|Dynamic|ダイナミック
+lab.solo|仅音效|僅音效|FX only|効果音のみ
+lab.full|完整混音|完整混音|Full mix|フルミックス
+lab.edge|起音|起音|Edge|アタック
+lab.bloom|铃音|鈴音|Bell|鈴音
+lab.air|尾音|尾音|Tail|余韻
+lab.close|收起|收起|Close|閉じる
+lab.test|对比试听|對比試聽|Compare|聴き比べ
+lab.stop|停止试听|停止試聽|End test|試聴停止
+lab.none|音效库未加载|音效庫未載入|Bank offline|バンク未読込
+lab.hint|对比试听  ·  同一段 34 音，原版和动态版各一遍|對比試聽  ·  同一段 34 音，原版和動態版各一遍|Compare  ·  34 hits, original then dynamic|聴き比べ  ·  同じ34音をオリジナル、ダイナミックの順で再生
+bloom.mix|満開编曲|満開編曲|Full Bloom|満開アレンジ
+bloom.silk|弦乐|弦樂|Strings|弦楽
+bloom.petal|拨弦|撥弦|Pluck|撥弦
+tap.play|节奏试玩|節奏試玩|Tap mode|タップ体験
+tap.keys|轻点谱面或按 F / J|輕點譜面或按 F / J|Tap the tab or press F / J|譜面をタップ または F / J
+cal.run|跟拍校准|跟拍校準|Calibrate|タイミング補正
+cal.route|输入设备|輸入裝置|Input device|入力機器
+cal.apply|应用|套用|Apply|適用
+cal.scope|只改本次游戏输入，下次启动恢复 MIC 1|只變更本次輸入，下次啟動恢復 MIC 1|This session only. Restarts on MIC 1.|今回のみ有効。次回は MIC 1 に戻ります
+cal.wait|预备四拍|預備四拍|Four beats in|4拍のカウント
+cal.play|每拍拨一次弦|每拍撥一次弦|Pick one note per beat|1拍ごとに弾く
+cal.desc|100 BPM　·　建议用同一个音，弹八次短音|100 BPM　·　建議用同一個音，彈八次短音|100 BPM  ·  Play eight short notes at the same pitch|100 BPM　·　同じ音を短く8回弾いてください
+cal.result|建议补偿|建議補償|Suggested offset|推奨補正値
+cal.fail|有效拍数不足或偏差过大|有效拍數不足或偏差過大|Too few consistent hits|安定した入力が不足しています
+cal.absent|所选输入不可用|所選輸入無法使用|Selected input unavailable|選択した入力を使用できません
+cal.free|自由发挥|自由發揮|Improvise|自由に演奏
